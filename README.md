@@ -31,3 +31,5 @@ To learn version control, repository management, branching, merging, and collabo
 
 ## Learning Progress
 Learning Git branching and merging.
+
+This is the main branch version.
