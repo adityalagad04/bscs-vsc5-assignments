@@ -32,4 +32,4 @@ To learn version control, repository management, branching, merging, and collabo
 ## Learning Progress
 Learning Git branching and merging.
 
-This is the updated main branch version.
+This is the final resolved version.
